@@ -1,6 +1,6 @@
 {
-  "versiune": "1.4",
-  "data": "2026-11-18",
+  "versiune": "1.5",
+  "data": "2026-11-30",
   "decizii": [
     {
       "id": "D1",
@@ -51,6 +51,11 @@
       "id": "D10",
       "text": "O firmă (AiVenture S.R.L.), mai multe site-uri; toate declară în schema.org aceeași organizație @id https://5thelement.ai/#organization, cu CUI, TVA, EUID, ONRC, adresă, ORCID și sameAs. Textele vizibile nu se schimbă. (Înlocuiește varianta inițială din aceeași zi, care împărțea artificial firmă/brand.)",
       "sursa": "utilizator 2026-11-18 (de acord cu propunerea); fără Wikidata/Wikipedia, la cererea utilizatorului"
+    },
+    {
+      "id": "D11",
+      "text": "aiventure.ro by 5thelement.ai: firma unică AiVenture S.R.L. (@id https://5thelement.ai/#organization, url https://5thelement.ai/), fără „5thelement.ai” ca nume alternativ al firmei și fără entitate Brand separată. Fiecare site = nod WebSite publicat de firmă și isPartOf https://5thelement.ai/#website. Câmpul brand_operare se scoate din master. Se aplică pe toate site-urile AiVenture.",
+      "sursa": "utilizator 2026-11-30 („Ar trebui să existe aiventure.ro by la 5thelement.ai”; „pe toate site-urile AiVenture”)"
     }
   ]
 }

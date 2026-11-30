@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.11",
-    "data": "2026-11-19",
+    "versiune": "1.12",
+    "data": "2026-11-30",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -10,7 +10,7 @@
   "firma": {
     "denumire_legala": "AiVenture S.R.L.",
     "denumire_alternativa": "AiVenture",
-    "brand_operare": "5thelement.ai",
+    "site_principal": "https://5thelement.ai/",
     "cui": "51415878",
     "cod_tva": "RO51415878",
     "euid": "ROONRC.J2025016406000",
@@ -51,7 +51,8 @@
       "sameAs: site-urile + profilurile oficiale"
     ],
     "insigna_eu_ai_act": "Servită de pe site-ul însuși, nu de pe alt domeniu.",
-    "stare": "APROBAT de Dan Ionescu 2026-11-18; aplicat pe aiventure.ro și 5thelement.ai"
+    "stare": "APROBAT de Dan Ionescu 2026-11-18; aplicat pe aiventure.ro și 5thelement.ai",
+    "site_uri_schema": "Fiecare site are un nod WebSite propriu, publicat de firma unică și parte din site-ul principal: aiventure.ro = „aiventure.ro by 5thelement.ai” (WebSite @id https://aiventure.ro/#website, publisher @id https://5thelement.ai/#organization, isPartOf @id https://5thelement.ai/#website). Firma nu are „5thelement.ai” ca nume alternativ și nu există entitate Brand separată; la produse, brand = firma unică (@id https://5thelement.ai/#organization). url-ul firmei = https://5thelement.ai/ peste tot."
   },
   "contact": {
     "email": "contact@5thelement.ai",
