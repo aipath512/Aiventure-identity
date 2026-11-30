@@ -1,7 +1,7 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.13",
+    "versiune": "1.14",
     "data": "2026-11-30",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
@@ -18,7 +18,7 @@
     "data_infiintare": "2025-03-07",
     "caen_principal": "6210",
     "sediu": {
-      "strada": "Drumul Pădurea Pustnicul nr. 141C, Corp A, Etaj 2, Ap. 5",
+      "strada": "Drumul Pădurea Pustnicu nr. 141C, Corp A, Etaj 2, Ap. 5",
       "localitate": "București",
       "sector": "Sector 1",
       "cod_postal": "014044",
