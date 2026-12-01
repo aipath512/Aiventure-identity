@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.14",
-    "data": "2026-11-30",
+    "versiune": "1.15",
+    "data": "2026-12-01",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -70,7 +70,8 @@
     "linkedin_personal": "https://ro.linkedin.com/in/dan-ionesco-a856082a0",
     "linkedin_personal_nume": "Dan Ionescu",
     "linkedin_firma": "https://www.linkedin.com/company/107338970",
-    "linkedin_firma_nume": "AiVenture Digital",
+    "linkedin_firma_adresa": "https://www.linkedin.com/company/aiventure-se/",
+    "linkedin_firma_nume": "AiVenture S.R.L.",
     "linkedin_showcase": "https://www.linkedin.com/showcase/5thelement-ai/",
     "crunchbase": "https://www.crunchbase.com/organization/aiventure-s-r-l",
     "facebook": "https://www.facebook.com/people/Aiventure/61573220584246/",
@@ -80,7 +81,7 @@
     "medium": "https://medium.com/@aipath512",
     "twitter_site": "@aipath512",
     "nota": "Adresele sunt scrise exact cum le-a dat utilizatorul (2026-10-20), cu excepția YouTube: handle-ul dat era @AIVenture-q8 (404); canalul real este @AIVenture-q8u (verificat live, canal „AI Venture”).",
-    "nota_linkedin": "2026-11-19: pagina de firmă LinkedIn se numește „AiVenture Digital”, pentru că numele „AiVenture” e folosit și de alții. Dan Ionescu are cont LinkedIn personal."
+    "nota_linkedin": "2026-12-01: pagina de firmă LinkedIn se numește „AiVenture S.R.L.”, București, site aiventure.ro (corectat de Dan Ionescu); adresa publică este linkedin.com/company/aiventure-se/ (aceeași pagină ca company/107338970). Înainte (2026-11-19) se numea „AiVenture Digital”."
   },
   "retea": {
     "flagship": "5thelement.ai",
