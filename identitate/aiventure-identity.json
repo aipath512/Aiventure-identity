@@ -1,7 +1,7 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.16",
+    "versiune": "1.17",
     "data": "2026-12-07",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
@@ -317,5 +317,144 @@
     "id_schema": "https://5thelement.ai/#team",
     "organizatie": "https://5thelement.ai/#organization",
     "nota": "2026-11-19: autorul tuturor articolelor de blog; pagina autorului are firma legală completă și lista articolelor."
+  },
+  "referinte": {
+    "_regula": "Sursa unică pentru toate referințele publice (footer rețea, /despre/, /presa/, semnătura e-mail, schema.org sameAs). null sau stare != live = nu se afișează ca publicat. Nimic inventat.",
+    "fondator_autor": {
+      "nume": "Dan Ionescu",
+      "nume_fr": "Dan Ionesco",
+      "rol": "Fondator AiVenture S.R.L.; arhitect de sisteme informatice; autor",
+      "experienta_public": "peste 25 de ani",
+      "cariera_public": [
+        "Société Générale (Paris)",
+        "Cap Gemini",
+        "IBM Global Services (New York, Londra, Sutton)"
+      ],
+      "pagina_autor": "https://aiventure.ro/autor/dan-ionescu/",
+      "orcid": "https://orcid.org/0009-0002-5498-1046",
+      "linkedin": "https://ro.linkedin.com/in/dan-ionesco-a856082a0",
+      "amazon_autor": "https://www.amazon.com/s?k=Dan+Ionesco&i=stripbooks"
+    },
+    "carti": [
+      {
+        "titlu": "CEO Cockpit: Ask Your Company. Exactly Like ChatGPT",
+        "autor": "Dan Ionesco",
+        "format": "Kindle eBook",
+        "editor": "Amazon KDP",
+        "asin": "B0HGGHGJSF",
+        "isbn": null,
+        "stare": "live",
+        "data": "2026-08-25",
+        "url": "https://www.amazon.com/dp/B0HGGHGJSF"
+      },
+      {
+        "titlu": "The Three Webs: How Value Moves Across the Human, AI, and Machine Webs—and How to Win in All Three",
+        "titlu_scurt": "The Three Webs",
+        "serie": "AI-First B2B Architecture, nr. 1",
+        "autor": "Dan Ionesco",
+        "format": "Paperback",
+        "editor": "Amazon KDP",
+        "asin": null,
+        "isbn": "979-8-1713-8457-9",
+        "stare": "in_verificare_kdp",
+        "data": "2026-12-07",
+        "url": "https://the3webs.com/en/",
+        "nota": "Trimisă la KDP pe 2026-12-07; după aprobare, url devine linkul Amazon și stare = live. Kindle eBook: Draft."
+      }
+    ],
+    "publicatii": [
+      {
+        "titlu": "The AI-Native Enterprise™ Technical Report TR-001, Version 1.0",
+        "tip": "Technical note",
+        "editor": "Zenodo (CERN)",
+        "doi": "10.5281/zenodo.20997036",
+        "data": "2026-06-28",
+        "licenta": "CC BY 4.0",
+        "url": "https://doi.org/10.5281/zenodo.20997036"
+      }
+    ],
+    "directoare": [
+      {
+        "nume": "Sortlist",
+        "url": "https://www.sortlist.com/agency/aiventure-s-r-l",
+        "stare": "live",
+        "din": "2026-12-07"
+      },
+      {
+        "nume": "TechBehemoths",
+        "url": "https://techbehemoths.com/company/aiventure-srl",
+        "stare": "live",
+        "din": "2026-12-07"
+      },
+      {
+        "nume": "GoodFirms",
+        "url": "https://www.goodfirms.co/company/aiventure-srl",
+        "stare": "live",
+        "din": "2026-12-06",
+        "nota": "corectura nume/adresă cerută 2026-12-06"
+      },
+      {
+        "nume": "Clutch",
+        "url": "https://clutch.co/profile/aiventure-srl",
+        "stare": "live",
+        "din": "2026-12-06",
+        "nota": "textul public încă vechi (aiventure.digital) la 2026-12-07; corecturile trimise așteaptă publicarea Clutch"
+      },
+      {
+        "nume": "DesignRush",
+        "url": null,
+        "stare": "in_verificare",
+        "din": "2026-12-07"
+      },
+      {
+        "nume": "Crunchbase",
+        "url": "https://www.crunchbase.com/organization/aiventure-s-r-l",
+        "stare": "live"
+      }
+    ],
+    "retele_sociale": [
+      {
+        "nume": "LinkedIn (firmă)",
+        "url": "https://www.linkedin.com/company/aiventure-se/"
+      },
+      {
+        "nume": "LinkedIn (Dan Ionescu)",
+        "url": "https://ro.linkedin.com/in/dan-ionesco-a856082a0"
+      },
+      {
+        "nume": "LinkedIn (5thelement.ai)",
+        "url": "https://www.linkedin.com/showcase/5thelement-ai/"
+      },
+      {
+        "nume": "YouTube",
+        "url": "https://www.youtube.com/@AIVenture-q8u"
+      },
+      {
+        "nume": "X",
+        "url": "https://x.com/aipath512"
+      },
+      {
+        "nume": "Facebook",
+        "url": "https://www.facebook.com/people/Aiventure/61573220584246/"
+      },
+      {
+        "nume": "Medium",
+        "url": "https://medium.com/@aipath512"
+      },
+      {
+        "nume": "Reddit",
+        "url": "https://www.reddit.com/user/AiVentureRO/"
+      },
+      {
+        "nume": "WhatsApp",
+        "url": "https://api.whatsapp.com/send/?phone=40737123540"
+      }
+    ],
+    "pagini": {
+      "despre": "https://aiventure.ro/despre/",
+      "presa": "https://aiventure.ro/presa/",
+      "autor": "https://aiventure.ro/autor/dan-ionescu/",
+      "dovezi": "https://aiventure.ro/dovezi/"
+    }
   }
 }
