@@ -1,7 +1,7 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.17",
+    "versiune": "1.18",
     "data": "2026-12-07",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
@@ -378,7 +378,11 @@
         "nume": "Sortlist",
         "url": "https://www.sortlist.com/agency/aiventure-s-r-l",
         "stare": "live",
-        "din": "2026-12-07"
+        "din": "2026-12-07",
+        "portofoliu": "https://www.sortlist.com/agency/aiventure-s-r-l#portfolio",
+        "portofoliu_proiecte": [
+          "ECB Tax Accounting & HR (ecbtax.com), 2026"
+        ]
       },
       {
         "nume": "TechBehemoths",
