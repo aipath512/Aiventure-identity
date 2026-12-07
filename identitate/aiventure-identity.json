@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.15",
-    "data": "2026-12-01",
+    "versiune": "1.16",
+    "data": "2026-12-07",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -55,7 +55,8 @@
     "site_uri_schema": "Totul este „by AiVenture”: firma AiVenture S.R.L. face toate site-urile. Fiecare site are un nod WebSite propriu, publicat de firmă (publisher @id https://5thelement.ai/#organization), cu alternateName „<domeniu> by AiVenture” (ex. „aiventure.ro by AiVenture”). Site-urile nu sunt părți ale lui 5thelement.ai (fără isPartOf între site-uri). Firma nu are „5thelement.ai” ca nume alternativ și nu există entitate Brand separată."
   },
   "contact": {
-    "email": "contact@5thelement.ai",
+    "email": "contact@aiventure.ro",
+    "email_5thelement": "contact@5thelement.ai",
     "telefon": "+40 737 123 540",
     "whatsapp": "https://api.whatsapp.com/send/?phone=40737123540",
     "limbi": [
@@ -63,7 +64,7 @@
       "en",
       "fr"
     ],
-    "regula": "Singurul e-mail oficial este contact@5thelement.ai (decizie 2026-10-20). Alte adrese din imagini sau coduri nu sunt oficiale."
+    "regula": "E-mailul oficial afișat pe toate site-urile rețelei este contact@aiventure.ro; excepție: pe 5thelement.ai rămâne contact@5thelement.ai (decizie D13, 2026-12-07). Alte adrese din imagini sau coduri nu sunt oficiale."
   },
   "profiluri": {
     "reddit": "https://www.reddit.com/user/AiVentureRO/",

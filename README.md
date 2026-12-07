@@ -8,7 +8,7 @@ Masterul unic al identității AiVenture S.R.L. Tot ce privește firma (date leg
 - `decizii/decizii.json` — registrul deciziilor.
 
 ## Reguli
-1. Un singur e-mail oficial: contact@5thelement.ai.
+1. E-mail oficial pe site-urile rețelei: contact@aiventure.ro; pe 5thelement.ai: contact@5thelement.ai (D13, 2026-12-07).
 2. Fișierele se modifică prin pull request, din browser; nu se ține nicio copie locală.
 3. Numele de bază al fișierelor nu se schimbă; versiunea stă în câmpul `_meta` și în istoricul Git.
 4. Tot conținutul este public.
