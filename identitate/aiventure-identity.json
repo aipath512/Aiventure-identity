@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.18",
-    "data": "2026-12-07",
+    "versiune": "1.19",
+    "data": "2026-12-09",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -392,10 +392,10 @@
       },
       {
         "nume": "GoodFirms",
-        "url": "https://www.goodfirms.co/company/aiventure-srl",
+        "url": "https://www.goodfirms.co/company/ai-venture-srl",
         "stare": "live",
         "din": "2026-12-06",
-        "nota": "corectura nume/adresă cerută 2026-12-06"
+        "nota": "corectura nume/adresă cerută 2026-12-06; 2026-12-09: adresa veche /company/aiventure-srl ducea la homepage, înlocuită cu /company/ai-venture-srl (listată în goodfirms.co/seo-agencies/bucharest, cu link spre aiventure.ro)"
       },
       {
         "nume": "Clutch",
@@ -414,6 +414,34 @@
         "nume": "Crunchbase",
         "url": "https://www.crunchbase.com/organization/aiventure-s-r-l",
         "stare": "live"
+      },
+      {
+        "nume": "Termene.ro",
+        "url": "https://termene.ro/firma/51415878-AIVENTURE-SRL",
+        "stare": "live",
+        "din": "2026-12-09",
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+      },
+      {
+        "nume": "ListaFirme.ro",
+        "url": "https://listafirme.ro/aiventure-srl-51415878/",
+        "stare": "live",
+        "din": "2026-12-09",
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+      },
+      {
+        "nume": "FirmeAlert.ro",
+        "url": "https://firmealert.ro/firma/aiventure-srl-ee4sj0",
+        "stare": "live",
+        "din": "2026-12-09",
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+      },
+      {
+        "nume": "Agenstry",
+        "url": null,
+        "stare": "in_verificare",
+        "din": "2026-12-09",
+        "nota": "apare în căutări (AiVenture Service Buyer Agent), dar adresa exactă a profilului nu a fost găsită; de completat"
       }
     ],
     "retele_sociale": [
