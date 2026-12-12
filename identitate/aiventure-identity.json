@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.20",
-    "data": "2026-12-12",
+    "versiune": "1.21",
+    "data": "2026-12-13",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -80,6 +80,8 @@
     "youtube": "https://www.youtube.com/@AIVenture-q8u",
     "whatsapp": "https://api.whatsapp.com/send/?phone=40737123540",
     "medium": "https://medium.com/@aipath512",
+    "google_business": "https://www.google.com/maps/place/?q=place_id:ChIJqZdrOrwdskAR_xC84aGEius",
+    "nota_google_business": "2026-12-13: fișa Google Business „AiVenture SRL”, Drumul Pădurea Pustnicu 141 C, telefon +40 737 123 540 (place_id verificat prin Google Places). Folosită în sameAs și hasMap.",
     "twitter_site": "@aipath512",
     "nota": "Adresele sunt scrise exact cum le-a dat utilizatorul (2026-10-20), cu excepția YouTube: handle-ul dat era @AIVenture-q8 (404); canalul real este @AIVenture-q8u (verificat live, canal „AI Venture”).",
     "nota_linkedin": "2026-12-01: pagina de firmă LinkedIn se numește „AiVenture S.R.L.”, București, site aiventure.ro (corectat de Dan Ionescu); adresa publică este linkedin.com/company/aiventure-se/ (aceeași pagină ca company/107338970). Înainte (2026-11-19) se numea „AiVenture Digital”."
