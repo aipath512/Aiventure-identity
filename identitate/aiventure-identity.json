@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.19",
-    "data": "2026-12-09",
+    "versiune": "1.20",
+    "data": "2026-12-12",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
@@ -319,7 +319,7 @@
     "nota": "2026-11-19: autorul tuturor articolelor de blog; pagina autorului are firma legală completă și lista articolelor."
   },
   "referinte": {
-    "_regula": "Sursa unică pentru toate referințele publice (footer rețea, /despre/, /presa/, semnătura e-mail, schema.org sameAs). null sau stare != live = nu se afișează ca publicat. Nimic inventat.",
+    "_regula": "Sursa unică a referințelor. Afișează ca publicate doar elementele live; elementele în verificare sau în curs editorial se disting explicit. Profilurile firmei sunt separate de publicațiile autorului și de mențiunile tehnice.",
     "fondator_autor": {
       "nume": "Dan Ionescu",
       "nume_fr": "Dan Ionesco",
@@ -345,7 +345,8 @@
         "isbn": null,
         "stare": "live",
         "data": "2026-08-25",
-        "url": "https://www.amazon.com/dp/B0HGGHGJSF"
+        "url": "https://www.amazon.com/dp/B0HGGHGJSF",
+        "descriere": "Conversația CEO-ului cu informațiile și sistemele firmei printr-o interfață AI."
       },
       {
         "titlu": "The Three Webs: How Value Moves Across the Human, AI, and Machine Webs—and How to Win in All Three",
@@ -354,12 +355,14 @@
         "autor": "Dan Ionesco",
         "format": "Paperback",
         "editor": "Amazon KDP",
-        "asin": null,
+        "asin": "B0HVPK6QXH",
         "isbn": "979-8-1713-8457-9",
-        "stare": "in_verificare_kdp",
-        "data": "2026-12-07",
-        "url": "https://the3webs.com/en/",
-        "nota": "Trimisă la KDP pe 2026-12-07; după aprobare, url devine linkul Amazon și stare = live. Kindle eBook: Draft."
+        "stare": "live",
+        "data": "2026-12-11",
+        "url": "https://www.amazon.com/dp/B0HVPK6QXH",
+        "nota": "Paperback confirmat de Amazon KDP la 11 decembrie 2026; Kindle neconfirmat.",
+        "site_carte": "https://the3webs.com/en/",
+        "descriere": "Arhitectura valorii economice în Human Web, AI Web și Machine Web."
       }
     ],
     "publicatii": [
@@ -370,7 +373,21 @@
         "doi": "10.5281/zenodo.20997036",
         "data": "2026-06-28",
         "licenta": "CC BY 4.0",
-        "url": "https://doi.org/10.5281/zenodo.20997036"
+        "url": "https://doi.org/10.5281/zenodo.20997036",
+        "descriere": "Business Memory™, AI Workforce™ și AI Delivery Infrastructure (ADI™): arhitectura întreprinderii native AI.",
+        "stare": "live"
+      },
+      {
+        "titlu": "CUM ALEGE AI? — 30 de semnale pentru a fi găsit și recomandat de AI",
+        "versiune": "0.2.5",
+        "tip": "Preprint",
+        "editor": "Zenodo",
+        "doi": "10.5281/zenodo.25105697",
+        "data": "2026-12-11",
+        "url": "https://doi.org/10.5281/zenodo.25105697",
+        "stare": "live",
+        "descriere": "Metodologie de analiză a semnalelor de vizibilitate AI și studiu de caz ECBTAX BEFORE; nu demonstrează un efect AFTER.",
+        "verificare": "2026-12-12"
       }
     ],
     "directoare": [
@@ -382,66 +399,162 @@
         "portofoliu": "https://www.sortlist.com/agency/aiventure-s-r-l#portfolio",
         "portofoliu_proiecte": [
           "ECB Tax Accounting & HR (ecbtax.com), 2026"
-        ]
+        ],
+        "descriere": "Profil de agenție GEO și portofoliu ECBTAX; nu echivalează cu o recenzie independentă.",
+        "tip": "director_comercial"
       },
       {
         "nume": "TechBehemoths",
         "url": "https://techbehemoths.com/company/aiventure-srl",
         "stare": "live",
-        "din": "2026-12-07"
+        "din": "2026-12-07",
+        "descriere": "Director internațional de companii IT și servicii digitale.",
+        "tip": "director_comercial"
       },
       {
         "nume": "GoodFirms",
         "url": "https://www.goodfirms.co/company/ai-venture-srl",
         "stare": "live",
         "din": "2026-12-06",
-        "nota": "corectura nume/adresă cerută 2026-12-06; 2026-12-09: adresa veche /company/aiventure-srl ducea la homepage, înlocuită cu /company/ai-venture-srl (listată în goodfirms.co/seo-agencies/bucharest, cu link spre aiventure.ro)"
+        "nota": "corectura nume/adresă cerută 2026-12-06; 2026-12-09: adresa veche /company/aiventure-srl ducea la homepage, înlocuită cu /company/ai-venture-srl (listată în goodfirms.co/seo-agencies/bucharest, cu link spre aiventure.ro)",
+        "descriere": "Director B2B de furnizori de servicii SEO și AI.",
+        "tip": "director_comercial"
       },
       {
         "nume": "Clutch",
-        "url": "https://clutch.co/profile/aiventure-srl",
+        "url": "https://clutch.co/profile/aiventure-srl-0",
         "stare": "live",
         "din": "2026-12-06",
-        "nota": "textul public încă vechi (aiventure.digital) la 2026-12-07; corecturile trimise așteaptă publicarea Clutch"
+        "nota": "textul public încă vechi (aiventure.digital) la 2026-12-07; corecturile trimise așteaptă publicarea Clutch",
+        "descriere": "Profil B2B de servicii GEO, SEO și consultanță AI; identifică firma prin CUI 51415878.",
+        "tip": "director_comercial",
+        "verificare": "2026-12-12"
       },
       {
         "nume": "DesignRush",
-        "url": null,
-        "stare": "in_verificare",
-        "din": "2026-12-07"
+        "url": "https://www.designrush.com/agency/profile/aiventure-s-r-l",
+        "stare": "live",
+        "din": "2026-12-07",
+        "descriere": "Profil de agenție: servicii GEO, SEO și portofoliu.",
+        "tip": "director_comercial",
+        "verificare": "2026-12-12"
       },
       {
         "nume": "Crunchbase",
         "url": "https://www.crunchbase.com/organization/aiventure-s-r-l",
-        "stare": "live"
+        "stare": "live",
+        "descriere": "Profil de companie și informații de afaceri.",
+        "tip": "director_comercial"
       },
       {
         "nume": "Termene.ro",
         "url": "https://termene.ro/firma/51415878-AIVENTURE-SRL",
         "stare": "live",
         "din": "2026-12-09",
-        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878",
+        "descriere": "Registru economic: identificare prin CUI 51415878.",
+        "tip": "registru_economic"
       },
       {
         "nume": "ListaFirme.ro",
         "url": "https://listafirme.ro/aiventure-srl-51415878/",
         "stare": "live",
         "din": "2026-12-09",
-        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878",
+        "descriere": "Registru de firme: identitate juridică prin CUI 51415878.",
+        "tip": "registru_economic"
       },
       {
         "nume": "FirmeAlert.ro",
         "url": "https://firmealert.ro/firma/aiventure-srl-ee4sj0",
         "stare": "live",
         "din": "2026-12-09",
-        "nota": "registru comercial RO, identifică firma prin CUI 51415878"
+        "nota": "registru comercial RO, identifică firma prin CUI 51415878",
+        "descriere": "Fișă de identificare și informații comerciale prin CUI 51415878.",
+        "tip": "registru_economic"
       },
       {
         "nume": "Agenstry",
+        "url": "https://agenstry.com/providers/AiVenture%20S.R.L.",
+        "stare": "live",
+        "din": "2026-12-09",
+        "nota": "apare în căutări (AiVenture Service Buyer Agent), dar adresa exactă a profilului nu a fost găsită; de completat",
+        "descriere": "Profil de furnizor de agenți AI; AiVenture Seller Agent și FirmsFinder AI.",
+        "tip": "director_agenti",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "G2",
+        "url": "https://www.g2.com/products/aiventure-srl/reviews",
+        "stare": "live",
+        "descriere": "Fișă publică G2 aprobată; încă nerevendicată la verificare, fără recenzii.",
+        "tip": "profil_produs",
+        "verificare": "2026-12-12",
+        "url_firma": "https://www.g2.com/sellers/aiventure-srl"
+      },
+      {
+        "nume": "Trustpilot",
+        "url": "https://www.trustpilot.com/review/aiventure.ro",
+        "stare": "live",
+        "descriere": "Profil al domeniului aiventure.ro, revendicat în decembrie 2026; fără recenzii la verificare.",
+        "tip": "profil_recenzii",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "The Manifest",
+        "url": "https://themanifest.com/company/aiventure-srl-0",
+        "stare": "live",
+        "descriere": "Fișă de companie și servicii B2B.",
+        "tip": "director_comercial",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "RadarFirme.ro",
+        "url": "https://radarfirme.ro/bucuresti/sectorul-1/aiventure-srl-51415878",
+        "stare": "live",
+        "descriere": "Fișă economică a firmei, identificată prin CUI 51415878; nu este o recomandare.",
+        "tip": "registru_economic",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "RisCo.ro",
         "url": null,
         "stare": "in_verificare",
-        "din": "2026-12-09",
-        "nota": "apare în căutări (AiVenture Service Buyer Agent), dar adresa exactă a profilului nu a fost găsită; de completat"
+        "descriere": "Demers raportat; URL public specific firmei neconfirmat.",
+        "tip": "in_verificare",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "Pagini Aurii",
+        "url": null,
+        "stare": "in_verificare",
+        "descriere": "Cont/listare raportată; URL public specific firmei neconfirmat.",
+        "tip": "in_verificare",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "Capterra",
+        "url": null,
+        "stare": "in_verificare",
+        "descriere": "Demers raportat; profil public neconfirmat.",
+        "tip": "in_verificare",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "Lantern",
+        "url": null,
+        "stare": "in_verificare",
+        "descriere": "Candidatură raportată; profil public neconfirmat.",
+        "tip": "in_verificare",
+        "verificare": "2026-12-12"
+      },
+      {
+        "nume": "Agentery",
+        "url": null,
+        "stare": "in_verificare",
+        "descriere": "URL raportat anterior; verificarea HTTPS a eșuat.",
+        "tip": "in_verificare",
+        "verificare": "2026-12-12"
       }
     ],
     "retele_sociale": [
@@ -480,6 +593,18 @@
       {
         "nume": "WhatsApp",
         "url": "https://api.whatsapp.com/send/?phone=40737123540"
+      },
+      {
+        "nume": "LinkedIn Company — 138484430",
+        "url": "https://www.linkedin.com/company/138484430",
+        "stare": "de_verificat",
+        "descriere": "Identificator furnizat de fondator; asociere publică neconfirmată."
+      },
+      {
+        "nume": "LinkedIn Showcase — 112224768",
+        "url": "https://www.linkedin.com/showcase/112224768",
+        "stare": "de_verificat",
+        "descriere": "Identificator furnizat de fondator; URL-ul existent 5thelement-ai rămâne referința publică."
       }
     ],
     "pagini": {
@@ -487,6 +612,38 @@
       "presa": "https://aiventure.ro/presa/",
       "autor": "https://aiventure.ro/autor/dan-ionescu/",
       "dovezi": "https://aiventure.ro/dovezi/"
-    }
+    },
+    "mentiuni_tehnice": [
+      {
+        "nume": "FirstSited",
+        "url": "https://firstsited.com/tech/aiventure",
+        "stare": "live",
+        "descriere": "Detecție tehnologică a AiVenture pe 3webobs.com; nu este profil de agenție, recenzie sau recomandare.",
+        "verificare": "2026-12-12"
+      }
+    ],
+    "presa_in_curs": [
+      {
+        "nume": "Start-up.ro",
+        "stare": "in_curs_editorial",
+        "url": null,
+        "descriere": "Interviu transmis redacției; nu este încă o apariție publicată."
+      },
+      {
+        "nume": "Business Review",
+        "stare": "in_curs_editorial",
+        "url": null,
+        "descriere": "Material de opinie transmis redacției; nu este încă o apariție publicată."
+      }
+    ],
+    "parteneriate": [
+      {
+        "nume": "ECB Tax Accounting & HR",
+        "url": "https://ecbtax.com/",
+        "stare": "live",
+        "descriere": "Parteneriat și studiu de caz; portofoliu public Sortlist, nu contract comercial independent certificat.",
+        "portofoliu": "https://www.sortlist.com/agency/aiventure-s-r-l#portfolio"
+      }
+    ]
   }
 }
