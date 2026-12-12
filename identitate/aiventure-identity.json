@@ -490,7 +490,8 @@
         "descriere": "Fișă publică G2 aprobată; încă nerevendicată la verificare, fără recenzii.",
         "tip": "profil_produs",
         "verificare": "2026-12-12",
-        "url_firma": "https://www.g2.com/sellers/aiventure-srl"
+        "url_firma": "https://www.g2.com/sellers/aiventure-srl",
+        "nota": "Profil de furnizor și profil de servicii ambele HTTP 200; categoria SEO Services; 0 recenzii; profilul de servicii nerevendicat."
       },
       {
         "nume": "Trustpilot",
