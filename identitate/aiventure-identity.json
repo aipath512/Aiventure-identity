@@ -1,11 +1,13 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.22",
-    "data": "2026-12-13",
+    "versiune": "1.23",
+    "data": "2026-12-14",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
-    "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20)."
+    "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20).",
+    "sesiune": "0008H",
+    "sesiune_data": "2026-12-14"
   },
   "firma": {
     "denumire_legala": "AiVenture S.R.L.",
@@ -21,7 +23,11 @@
       "strada": "Drumul Pădurea Pustnicu nr. 141C, Corp A, Etaj 2, Ap. 5",
       "localitate": "București",
       "sector": "Sector 1",
-      "geo": { "latitudine": 44.531287, "longitudine": 26.101059, "sursa": "fișa Google Business AiVenture SRL (place_id ChIJqZdrOrwdskAR_xC84aGEius), 2026-12-13" },
+      "geo": {
+        "latitudine": 44.531287,
+        "longitudine": 26.101059,
+        "sursa": "fișa Google Business AiVenture SRL (place_id ChIJqZdrOrwdskAR_xC84aGEius), 2026-12-13"
+      },
       "cod_postal": "014044",
       "tara": "RO"
     },
@@ -34,7 +40,10 @@
     "administrator_legal": {
       "nume": "Gratiela Ionescu",
       "functie": "Administrator"
-    }
+    },
+    "grafie_afisata": "AiVenture S.R.L.",
+    "denumire_certificat_onrc": "AIVENTURE S.R.L.",
+    "nota_omonime": "Există în lume mai multe firme „AiVenture”/„AI Venture”, cu alte scopuri; dezambiguizare prin CUI, EUID, sediu și site (decizie 2026-12-14)."
   },
   "regula_identitate": {
     "regula": "O firmă (AiVenture S.R.L., CUI 51415878), mai multe site-uri. Toate site-urile declară în schema.org aceeași organizație, cu același @id.",
@@ -85,7 +94,9 @@
     "nota_google_business": "2026-12-13: fișa Google Business „AiVenture SRL”, Drumul Pădurea Pustnicu 141 C, telefon +40 737 123 540 (place_id verificat prin Google Places). Folosită în sameAs și hasMap.",
     "twitter_site": "@aipath512",
     "nota": "Adresele sunt scrise exact cum le-a dat utilizatorul (2026-10-20), cu excepția YouTube: handle-ul dat era @AIVenture-q8 (404); canalul real este @AIVenture-q8u (verificat live, canal „AI Venture”).",
-    "nota_linkedin": "2026-12-01: pagina de firmă LinkedIn se numește „AiVenture S.R.L.”, București, site aiventure.ro (corectat de Dan Ionescu); adresa publică este linkedin.com/company/aiventure-se/ (aceeași pagină ca company/107338970). Înainte (2026-11-19) se numea „AiVenture Digital”."
+    "nota_linkedin": "2026-12-01: pagina de firmă LinkedIn se numește „AiVenture S.R.L.”, București, site aiventure.ro (corectat de Dan Ionescu); adresa publică este linkedin.com/company/aiventure-se/ (aceeași pagină ca company/107338970). Înainte (2026-11-19) se numea „AiVenture Digital”.",
+    "linkedin_firma_2": "https://www.linkedin.com/company/138484430",
+    "linkedin_showcase_2": "https://www.linkedin.com/showcase/112224768"
   },
   "retea": {
     "flagship": "5thelement.ai",
@@ -326,7 +337,7 @@
     "fondator_autor": {
       "nume": "Dan Ionescu",
       "nume_fr": "Dan Ionesco",
-      "rol": "Fondator AiVenture S.R.L.; arhitect de sisteme informatice; autor",
+      "rol": "Founder & CEO — AiVenture S.R.L.",
       "experienta_public": "peste 25 de ani",
       "cariera_public": [
         "Société Générale (Paris)",
@@ -336,7 +347,13 @@
       "pagina_autor": "https://aiventure.ro/autor/dan-ionescu/",
       "orcid": "https://orcid.org/0009-0002-5498-1046",
       "linkedin": "https://ro.linkedin.com/in/dan-ionesco-a856082a0",
-      "amazon_autor": "https://www.amazon.com/s?k=Dan+Ionesco&i=stripbooks"
+      "amazon_autor": "https://www.amazon.com/s?k=Dan+Ionesco&i=stripbooks",
+      "rol_scurt": "Founder & CEO",
+      "domenii": [
+        "AI Infrastructure",
+        "AI-Ready Websites",
+        "AI Discovery"
+      ]
     },
     "carti": [
       {
@@ -601,14 +618,14 @@
       {
         "nume": "LinkedIn Company — 138484430",
         "url": "https://www.linkedin.com/company/138484430",
-        "stare": "de_verificat",
-        "descriere": "Identificator furnizat de fondator; asociere publică neconfirmată."
+        "stare": "confirmat",
+        "descriere": "Confirmat de fondator la 14.12.2026."
       },
       {
         "nume": "LinkedIn Showcase — 112224768",
         "url": "https://www.linkedin.com/showcase/112224768",
-        "stare": "de_verificat",
-        "descriere": "Identificator furnizat de fondator; URL-ul existent 5thelement-ai rămâne referința publică."
+        "stare": "confirmat",
+        "descriere": "Confirmat de fondator la 14.12.2026."
       }
     ],
     "pagini": {
