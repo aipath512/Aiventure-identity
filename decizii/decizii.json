@@ -1,6 +1,6 @@
 {
-  "versiune": "1.8",
-  "data": "2026-12-07",
+  "versiune": "1.9",
+  "data": "2026-12-21",
   "decizii": [
     {
       "id": "D1",
@@ -66,6 +66,11 @@
       "id": "D13",
       "text": "E-mailul oficial afișat pe toate site-urile rețelei AiVenture devine contact@aiventure.ro (domeniul firmei, trimitere autentificată SPF+DKIM în Zoho). Excepție: 5thelement.ai păstrează contact@5thelement.ai. Adresele expeditor tehnice (Resend) nu se schimbă.",
       "sursa": "utilizator 2026-12-07"
+    },
+    {
+      "id": "D14",
+      "text": "Metoda AiVenture de verificare se fixează definitiv în cele 10 porunci din decizii/metoda-10-porunci.md: (1) Nu știm ≠ lipsește — stări 🟢/🟡/🔴/⚪ NV/⚫ NA, NV și NA excluse din scor dar afișate; (2) niciun scor fără acoperire, sub 80% = evaluare parțială; (3) afirmația ≤ dovada, criteriu fără regulă = NV; (4) perimetru declarat: ON-PAGE, ON-SITE, OFF-SITE, lumea AI; (5) fiecare treaptă de la permisiune la venit se dovedește separat; (6) date de actualizare reale; (7) o singură sursă de adevăr, HTML = JSON-LD; (8) fără bucătărie; (9) ÎNAINTE și DUPĂ identic, cu SHA-256 și OpenTimestamps; (10) gata = verificat live. Se aplică tuturor produselor și întâi AiVenture.",
+      "sursa": "utilizator 2026-12-21"
     }
   ]
 }
