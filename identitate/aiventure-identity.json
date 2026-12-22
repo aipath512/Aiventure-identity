@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.23",
-    "data": "2026-12-14",
+    "versiune": "1.24",
+    "data": "2026-12-22",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20).",
@@ -408,6 +408,20 @@
         "stare": "live",
         "descriere": "Metodologie de analiză a semnalelor de vizibilitate AI și studiu de caz ECBTAX BEFORE; nu demonstrează un efect AFTER.",
         "verificare": "2026-12-12"
+      }
+    ],
+    "comunicate_presa": [
+      {
+        "titlu": "AiVenture S.R.L., agenție GEO din București: cum poate fi găsită o firmă în ChatGPT, Gemini, Claude și Perplexity, cu verificare gratuită și prețuri publice",
+        "tip": "Comunicat de presă plătit, emis de AiVenture S.R.L.; nu este articol de redacție",
+        "editor": "AGERPRES",
+        "editor_url": "https://agerpres.ro/",
+        "sectiune": "Business OTS",
+        "data": "2026-12-22T08:31:56+02:00",
+        "limba": "ro-RO",
+        "imagine": "https://agerpres.ro/data/202612/20261222083140_844054.jpg",
+        "url": "https://agerpres.ro/ots/aiventure-s-r-l-agentie-geo-din-bucuresti-cum-poate-fi-gasita-o-firma-in-chatgpt-gemini-claude-si-pe--662996",
+        "stare": "live"
       }
     ],
     "directoare": [
