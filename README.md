@@ -9,6 +9,7 @@ Masterul unic al identității AiVenture S.R.L. Tot ce privește firma (date leg
 - `control/tabel_ai.py` — generează tabelul relațiilor din aiventure.ro/ai/; tabelul nu se editează în pagină.
 - `brand/` — logo (512, 256 în WebP/JPG/PNG), favicon-uri, manifest, `head-snippet.html`; `brand/variante/` = variante neoficiale.
 - `decizii/decizii.json` — registrul deciziilor.
+- `decizii/metoda-10-porunci.md` — cele 10 porunci ale metodei AiVenture de verificare (D14, 2026-12-21).
 
 ## Reguli
 1. E-mail oficial pe site-urile rețelei: contact@aiventure.ro; pe 5thelement.ai: contact@5thelement.ai (D13, 2026-12-07).
