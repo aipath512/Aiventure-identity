@@ -1,0 +1,390 @@
+{
+ "_meta": {
+  "nume": "AiVenture Identity — istoricul valorilor",
+  "versiune": "1.0",
+  "data": "2026-12-28",
+  "identificator_entitate": {
+   "tip": "CUI",
+   "valoare": "51415878"
+  },
+  "tipuri": {
+   "in_vigoare": "Valoarea actuală.",
+   "evolutie": "A fost adevărată în perioada de_la – pana_la, apoi s-a schimbat.",
+   "corectie": "Nu a fost niciodată corectă; perioada arată doar cât a fost publicată."
+  },
+  "regula": "O contradicție se judecă la o dată: un document datat poate păstra valoarea din vigoare atunci. Valorile corectate nu sunt valabile la nicio dată.",
+  "sursa": "Reconstruit din istoricul Git al registrelor. Datele sunt momentele înregistrării în registru.",
+  "lipsuri": [
+   "Schimbările de dinaintea primei înregistrări în registre nu sunt cunoscute."
+  ]
+ },
+ "valori": [
+  {
+   "entitate": "Firma",
+   "proprietate": "contact.email",
+   "valoare": "contact@5thelement.ai",
+   "de_la": "2026-10-20",
+   "pana_la": "2026-12-07",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure-identity@5dbeb90",
+   "nota": "Decizia D13; rămâne în vigoare pe 5thelement.ai."
+  },
+  {
+   "entitate": "Firma",
+   "proprietate": "contact.email",
+   "valoare": "contact@aiventure.ro",
+   "de_la": "2026-12-07",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure-identity@5dbeb90"
+  },
+  {
+   "entitate": "Adresă",
+   "proprietate": "cod_postal",
+   "valoare": "014044",
+   "de_la": null,
+   "pana_la": null,
+   "tip": "corectie",
+   "publicata_gresit": [
+    "2026-10-20",
+    "2026-12-28"
+   ],
+   "inlocuita_de": "014042",
+   "cauta": "014044",
+   "dovada": "aipath512/aiventure-identity@698f8ff"
+  },
+  {
+   "entitate": "Adresă",
+   "proprietate": "strada",
+   "valoare": "Drumul Pădurea Pustnicul",
+   "de_la": null,
+   "pana_la": null,
+   "tip": "corectie",
+   "publicata_gresit": [
+    "2026-10-20",
+    "2026-11-30"
+   ],
+   "inlocuita_de": "Drumul Pădurea Pustnicu",
+   "cauta": "Pădurea Pustnicul",
+   "dovada": "aipath512/aiventure-identity@46fa847"
+  },
+  {
+   "entitate": "GEO-00",
+   "proprietate": "pret_lei",
+   "valoare": 0,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-01",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-01",
+   "proprietate": "pret_lei",
+   "valoare": 49,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-01",
+   "proprietate": "pret_lei",
+   "valoare": 290,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-02",
+   "proprietate": "pret_lei",
+   "valoare": 1250,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-02",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-02",
+   "proprietate": "pret_lei",
+   "valoare": 390,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-03",
+   "proprietate": "pret_lei",
+   "valoare": 2250,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-03",
+   "proprietate": "pret_lei",
+   "valoare": 499,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-04",
+   "proprietate": "pret_lei",
+   "valoare": 345,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-04",
+   "proprietate": "pret_lei",
+   "valoare": 99,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-04",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-05",
+   "proprietate": "pret_lei",
+   "valoare": 275,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-05",
+   "proprietate": "pret_lei",
+   "valoare": 99,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-05",
+   "proprietate": "pret_lei",
+   "valoare": 199,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-06",
+   "proprietate": "pret_lei",
+   "valoare": 1000,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-06",
+   "proprietate": "pret_lei",
+   "valoare": 249,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-06",
+   "proprietate": "pret_lei",
+   "valoare": 390,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-07",
+   "proprietate": "pret_lei",
+   "valoare": 4999,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-07",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-07",
+   "proprietate": "pret_lei",
+   "valoare": 390,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-08",
+   "proprietate": "pret_lei",
+   "valoare": 195,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-08",
+   "proprietate": "pret_lei",
+   "valoare": 49,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-08",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": "2026-12-15T10:34:32+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-08",
+   "proprietate": "pret_lei",
+   "valoare": 299,
+   "de_la": "2026-12-15T10:34:32+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@204311ec"
+  },
+  {
+   "entitate": "GEO-09",
+   "proprietate": "pret_lei",
+   "valoare": 2184,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-09",
+   "proprietate": "pret_lei",
+   "valoare": 149,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-09",
+   "proprietate": "pret_lei",
+   "valoare": 390,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  },
+  {
+   "entitate": "GEO-10",
+   "proprietate": "pret_lei",
+   "valoare": 650,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-10",
+   "proprietate": "pret_lei",
+   "valoare": 299,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T10:39:00+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-10",
+   "proprietate": "pret_lei",
+   "valoare": 349,
+   "de_la": "2026-12-15T10:39:00+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@7a7cbfb3"
+  },
+  {
+   "entitate": "GEO-11",
+   "proprietate": "pret_lei",
+   "valoare": 780,
+   "de_la": "2026-11-30T15:20:05+02:00",
+   "pana_la": "2026-12-04T12:12:50+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@33e6fbad",
+   "nota": "Prima înregistrare în registru; valoarea poate fi mai veche."
+  },
+  {
+   "entitate": "GEO-11",
+   "proprietate": "pret_lei",
+   "valoare": 399,
+   "de_la": "2026-12-04T12:12:50+02:00",
+   "pana_la": "2026-12-15T09:04:51+02:00",
+   "tip": "evolutie",
+   "dovada": "aipath512/aiventure@129a0fde"
+  },
+  {
+   "entitate": "GEO-11",
+   "proprietate": "pret_lei",
+   "valoare": 390,
+   "de_la": "2026-12-15T09:04:51+02:00",
+   "pana_la": null,
+   "tip": "in_vigoare",
+   "dovada": "aipath512/aiventure@fd6f1807"
+  }
+ ]
+}

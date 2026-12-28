@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Control al relațiilor AiVenture, v1.2 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
+"""Control al relațiilor AiVenture, v1.3 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
 Utilizare: python3 control/verifica_relatii.py [--json raport.json] [--toate] [--fara-extern] [--fara-tabel]
 --toate = toate paginile din sitemap-urile rețelei; --fara-extern = sare peste profilurile externe.   Cod de ieșire 1 dacă există contradicții."""
-import json, re, subprocess, sys, time
+import hashlib, json, re, subprocess, sys, time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 D = Path(__file__).resolve().parent.parent / 'identitate'
-M = json.loads((D / 'aiventure-identity.json').read_text()); REL = json.loads((D / 'aiventure-relatii.json').read_text())
+M = json.loads((D / 'aiventure-identity.json').read_text()); REL = json.loads((D / 'aiventure-relatii.json').read_text()); IST = json.loads((D / 'aiventure-istoric.json').read_text())
 rap = []
 def nota(rel, stare, ce): rap.append({'relatie': rel, 'stare': stare, 'detaliu': ce})
 def get(u):
@@ -47,8 +47,8 @@ def pune(rel, v, u): val[rel].setdefault(str(v), set()).add(u)
 citite = 0
 for u, (c, s) in P.items():
     if c != '200': nota('REL-000009', 'NEVERIFICABIL', f'{u} răspunde {c}'); continue
-    for x in REL['valori_retrase']:
-        if x['valoare'] in s and '/dovezi/' not in u: nota('VALOARE-RETRASA', 'CONTRADICTIE', f"{x['ce']} {x['valoare']} pe {u}")
+    for x in (v for v in IST['valori'] if v['tip'] == 'corectie'):
+        if x['cauta'] in s and '/dovezi/' not in u: nota('VALOARE-RETRASA', 'CONTRADICTIE', f"{x['proprietate']} {x['valoare']} pe {u}")
     citite += 1; N = noduri(s); idp = {n['@id']: n for n in N if n.get('@id') and n.get('name')}
     for n in N:
         if n.get('@type') == 'INVALID': nota('JSON-LD', 'CONTRADICTIE', f'{u}: JSON-LD invalid')
@@ -113,5 +113,5 @@ for rel, e, (c, s) in X:
 nr = {k: sum(r['stare'] == k for r in rap) for k in ('OK', 'CONTRADICTIE', 'LIPSA', 'NEVERIFICABIL')}
 for r in rap: print(f"{r['stare']:<14}{r['relatie']}  {r['detaliu']}")
 print(f'\n{citite} din {len(P)} pagini controlabile citite ({100 * citite / len(P):.1f}%) ·', nr)
-if '--json' in sys.argv: Path(sys.argv[sys.argv.index('--json') + 1]).write_text(json.dumps({'data': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'pagini': {'citite': citite, 'total': len(P)}, 'total': nr, 'rezultate': rap}, ensure_ascii=False, indent=1))
+if '--json' in sys.argv: Path(sys.argv[sys.argv.index('--json') + 1]).write_text(json.dumps({'data': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'pagini': {'citite': citite, 'total': len(P)}, 'total': nr, 'rezultate': rap, **({'suprafete': [{'url': u, 'http': c, 'octeti': len(s.encode()), 'sha256': hashlib.sha256(s.encode()).hexdigest() if c == '200' else None} for u, (c, s) in sorted(P.items())], 'valori_observate': {k: {v: len(u) for v, u in d.items()} for k, d in val.items()}} if '--amprenta' in sys.argv else {})}, ensure_ascii=False, indent=1))
 sys.exit(1 if nr['CONTRADICTIE'] else 0)

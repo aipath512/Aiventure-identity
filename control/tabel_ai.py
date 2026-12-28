@@ -13,7 +13,7 @@ def constatat():
     m = json.loads((D / 'aiventure-identity.json').read_text(encoding='utf8')); r = m['referinte']
     g = json.loads(subprocess.run(['curl', '-sfL', '-m', '40', '--retry', '3', 'https://raw.githubusercontent.com/aipath512/aiventure/main/servicii-geo.json'], capture_output=True, text=True, check=True).stdout)['servicii']
     live = lambda l: sum(1 for x in l if x.get('stare') == 'live' and (x.get('url') or x.get('doi')))
-    _c.update({'REL-000004': 1, 'REL-000007': 1, 'REL-000010': len(g), 'REL-000011': 1 if all(isinstance(x['pret_lei'], int) for x in g) else 0, 'REL-000012': 1,
+    _c.update({'REL-000004': 1, 'REL-000007': 1, 'REL-000010': len(g), 'REL-000011': 1 if all(isinstance(x['pret_lei'], int) for x in g) else 0, 'REL-000012': 1, 'REL-000019': 1 if re.fullmatch(r'\d{4}', str(m['firma']['caen_principal'])) else 0,
                'REL-000013': live(r['directoare']), 'REL-000015': live(r['carti']), 'REL-000016': live(r['publicatii']), 'REL-000017': 1, 'REL-000018': live(r['comunicate_presa'])})
     return _c
 def permis(n, c): lo, _, hi = c.partition('..'); return n >= int(lo) and (hi == '*' or n <= int(hi or lo))
