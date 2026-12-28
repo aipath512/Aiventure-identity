@@ -1,8 +1,8 @@
 {
   "_meta": {
     "nume": "AiVenture Identity",
-    "versiune": "1.24",
-    "data": "2026-12-22",
+    "versiune": "1.25",
+    "data": "2026-12-28",
     "regula": "Masterul unic. Tot ce privește AiVenture se editează DOAR aici; site-urile, Workerul și schema se generează din acest fișier. null = lipsă, nimic nu se inventează.",
     "public": true,
     "nota_public": "Firma este persoană juridică; toate datele din acest fișier sunt publice (decizie 2026-10-20).",
@@ -28,7 +28,7 @@
         "longitudine": 26.101059,
         "sursa": "fișa Google Business AiVenture SRL (place_id ChIJqZdrOrwdskAR_xC84aGEius), 2026-12-13"
       },
-      "cod_postal": "014044",
+      "cod_postal": "014042",
       "tara": "RO"
     },
     "fondator": {
