@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Control al relațiilor AiVenture, v1.1 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
-Utilizare: python3 control/verifica_relatii.py [--json raport.json]   Cod de ieșire 1 dacă există contradicții."""
+"""Control al relațiilor AiVenture, v1.2 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
+Utilizare: python3 control/verifica_relatii.py [--json raport.json] [--toate] [--fara-extern] [--fara-tabel]
+--toate = toate paginile din sitemap-urile rețelei; --fara-extern = sare peste profilurile externe.   Cod de ieșire 1 dacă există contradicții."""
 import json, re, subprocess, sys, time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -31,7 +32,14 @@ for r in REL['relatii']:
 # 2. o singură valoare, pe toate site-urile
 f = M['firma']; tel = re.sub(r'\D', '', M['contact']['telefon'])
 urls = [f'https://{d}/' for d in M['retea']['domenii']] + ['https://aiventure.ro/' + p for p in ('ai/', 'despre/', 'contact/', 'servicii-geo/', 'servicii-geo/geo-00/', 'servicii-geo/geo-01/', 'autor/dan-ionescu/')]
-with ThreadPoolExecutor(8) as ex: P = dict(zip(urls, ex.map(get, urls)))
+if '--toate' in sys.argv:
+    for d in M['retea']['domenii']:
+        c, s = get(f'https://{d}/sitemap.xml'); L = re.findall(r'<loc>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)', s)
+        for x in [x for x in L if x.endswith('.xml')]: L += re.findall(r'<loc>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)', get(x)[1])
+        urls += [x.replace('&amp;', '&') for x in L if not x.endswith('.xml')]
+    urls = list(dict.fromkeys(urls))
+with ThreadPoolExecutor(10) as ex: P = dict(zip(urls, ex.map(get, urls)))
+P = {u: (get(u) if v[0] in ('000', '429', '502', '503', '522', '524') else v) for u, v in P.items()}
 def al_firmei(n): return f['cui'] in json.dumps([n.get(k) for k in ('taxID', 'vatID', 'identifier')], ensure_ascii=False) or str(n.get('@id', '')).endswith(('5thelement.ai/#organization', 'aiventure.ro/#organization'))
 def lista(v): return v if isinstance(v, list) else [] if v is None else [v]
 val = {k: {} for k in ('REL-000001', 'REL-000002', 'REL-000003', 'REL-000005', 'REL-000006', 'REL-000007')}
@@ -39,6 +47,8 @@ def pune(rel, v, u): val[rel].setdefault(str(v), set()).add(u)
 citite = 0
 for u, (c, s) in P.items():
     if c != '200': nota('REL-000009', 'NEVERIFICABIL', f'{u} răspunde {c}'); continue
+    for x in REL['valori_retrase']:
+        if x['valoare'] in s and '/dovezi/' not in u: nota('VALOARE-RETRASA', 'CONTRADICTIE', f"{x['ce']} {x['valoare']} pe {u}")
     citite += 1; N = noduri(s); idp = {n['@id']: n for n in N if n.get('@id') and n.get('name')}
     for n in N:
         if n.get('@type') == 'INVALID': nota('JSON-LD', 'CONTRADICTIE', f'{u}: JSON-LD invalid')
@@ -57,7 +67,7 @@ bun = {'REL-000001': {f['cui']}, 'REL-000002': {f['euid']}, 'REL-000003': {f['co
 for r, vs in val.items():
     rele = {v: sorted(u) for v, u in vs.items() if v not in bun[r]}
     if not vs: nota(r, 'NEVERIFICABIL', 'nicio valoare găsită în schema.org')
-    elif rele: nota(r, 'CONTRADICTIE', '; '.join(f'{v} pe {", ".join(u)}' for v, u in rele.items()))
+    elif rele: nota(r, 'CONTRADICTIE', '; '.join(f'{v} pe {", ".join(u[:5])}' + (f' și încă {len(u) - 5}' if len(u) > 5 else '') for v, u in rele.items()))
     else: nota(r, 'OK', f'{" / ".join(vs)} pe {len(set().union(*vs.values()))} pagini')
 # 3. servicii și prețuri: registru = llms.txt = pagina serviciului, iar pagina trimite înapoi la catalog
 S = json.loads(get('https://aiventure.ro/servicii-geo.json')[1])['servicii']; L = get('https://aiventure.ro/llms.txt')[1]
@@ -80,8 +90,11 @@ with ThreadPoolExecutor(6) as ex:
 a = get('https://aiventure.ro/ai/')[1]
 nota('REL-000012', 'OK' if 'href="/llms.txt"' in a and 'https://aiventure.ro/ai/' in L else 'CONTRADICTIE', '/ai/ ↔ llms.txt')
 import tabel_ai
+K = tabel_ai.constatat(); RI = {r['id']: r for r in REL['relatii']}
+for i, n in K.items():
+    c = RI[i]['cardinalitate_a_spre_b']; nota(i, 'OK' if tabel_ai.permis(n, c) else 'CONTRADICTIE', f'cardinalitate constatată {n}, permisă {c}')
 bl = tabel_ai.bloc(a)
-nota('TABEL-AI', 'OK' if bl == tabel_ai.tabel() else 'CONTRADICTIE', 'tabelul din /ai/ este identic cu masterul' if bl == tabel_ai.tabel() else 'tabelul din /ai/ diferă de master' if bl else 'marcajele tabelului lipsesc din /ai/')
+if '--fara-tabel' not in sys.argv: nota('TABEL-AI', 'OK' if bl == tabel_ai.tabel() else 'CONTRADICTIE', 'tabelul din /ai/ este identic cu masterul' if bl == tabel_ai.tabel() else 'tabelul din /ai/ diferă de master' if bl else 'marcajele tabelului lipsesc din /ai/')
 cu, su = get('https://ecbtax.com/dovezi/'); co, so = get('https://aiventure.ro/dovezi/')
 nota('REL-000017', 'NEVERIFICABIL' if '200' not in (cu,) or co != '200' else 'OK' if 'aiventure.ro' in su and 'ecbtax.com' in so else 'LIPSA', 'dovezile AiVenture ↔ ECBTAX')
 for p in M['referinte']['comunicate_presa']:
@@ -90,6 +103,7 @@ for p in M['referinte']['comunicate_presa']:
 toate = ' '.join(s for _, s in P.values())
 def ext(e): return e, get(e['url'])
 E = [('REL-000013', d) for d in M['referinte']['directoare']] + [('REL-000014', d) for d in M['referinte']['comunicate_presa']]
+if '--fara-extern' in sys.argv: E = []
 with ThreadPoolExecutor(6) as ex: X = list(ex.map(lambda z: (z[0], *ext(z[1])), E))
 for rel, e, (c, s) in X:
     if not e.get('url'): nota(rel, 'LIPSA', f"{e.get('nume') or e.get('editor')}: fără adresă în master"); continue
@@ -98,6 +112,6 @@ for rel, e, (c, s) in X:
     nota(rel, st, f"{e.get('nume') or e.get('editor')}: noi→ea {'da' if dus else 'nu'}, ea→noi {'confirmat' if c == '200' and intors else 'neverificabil (HTTP ' + c + ')' if c != '200' else 'negăsit'}")
 nr = {k: sum(r['stare'] == k for r in rap) for k in ('OK', 'CONTRADICTIE', 'LIPSA', 'NEVERIFICABIL')}
 for r in rap: print(f"{r['stare']:<14}{r['relatie']}  {r['detaliu']}")
-print(f'\n{citite} pagini citite ·', nr)
-if '--json' in sys.argv: Path(sys.argv[sys.argv.index('--json') + 1]).write_text(json.dumps({'data': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'total': nr, 'rezultate': rap}, ensure_ascii=False, indent=1))
+print(f'\n{citite} din {len(P)} pagini controlabile citite ({100 * citite / len(P):.1f}%) ·', nr)
+if '--json' in sys.argv: Path(sys.argv[sys.argv.index('--json') + 1]).write_text(json.dumps({'data': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'pagini': {'citite': citite, 'total': len(P)}, 'total': nr, 'rezultate': rap}, ensure_ascii=False, indent=1))
 sys.exit(1 if nr['CONTRADICTIE'] else 0)

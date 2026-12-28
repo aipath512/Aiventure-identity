@@ -1,0 +1,26 @@
+# La fiecare modificare a masterului: toate paginile rețelei sunt comparate cu noile valori.
+# Tabelul din /ai/ este regenerat separat, în depozitul aiventure (relatii-ai.yml), în cel mult circa o oră.
+name: control-master
+on:
+  push:
+    branches: [main]
+    paths: ['identitate/**', 'control/*.py', 'control/*.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: control-master
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set +e
+          python3 control/verifica_relatii.py --toate --fara-tabel --fara-extern --json raport.json > raport.txt
+          cat raport.txt
+          test -s raport.json
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: control/anunta.sh raport.json raport.txt complet

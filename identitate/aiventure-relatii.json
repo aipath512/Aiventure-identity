@@ -1,7 +1,7 @@
 {
   "_meta": {
     "nume": "AiVenture Identity — relații",
-    "versiune": "1.1",
+    "versiune": "1.2",
     "data": "2026-12-28",
     "sesiune": "0008H",
     "regula": "Aici stau relațiile dintre entități. Valorile rămân în masterul identitate/aiventure-identity.json și în aiventure/servicii-geo.json; nu se copiază aici.",
@@ -16,7 +16,9 @@
       "extern": "Controlăm doar trimiterea spre sursă; trimiterea înapoi se verifică: confirmat / lipsă / neverificabil."
     },
     "limita": "Relațiile arată cine este firma, fără contradicții. Nu garantează recomandarea de către AI.",
-    "proiectie_ai": "Relațiile cu câmpul „afisare” se publică în https://aiventure.ro/ai/ prin control/tabel_ai.py. Tabelul nu se editează direct în pagină."
+    "proiectie_ai": "Relațiile cu câmpul „afisare” se publică în https://aiventure.ro/ai/ prin control/tabel_ai.py. Tabelul nu se editează direct în pagină.",
+    "cardinalitate": "cardinalitate_* = ce permite modelul (structurală). Cardinalitatea constatată se calculează din registre de control/tabel_ai.py și se scrie în pagină și în raport; nu se completează manual.",
+    "guvernanta": "Decizia D15: orice reprezentare a unei entități sau relații, pe orice suprafață controlată de AiVenture, trebuie să fie conformă cu masterul."
   },
   "relatii": [
     {
@@ -319,6 +321,20 @@
         "b": "AGERPRES Business OTS",
         "href": "#verificare"
       }
+    }
+  ],
+  "valori_retrase": [
+    {
+      "valoare": "014044",
+      "inlocuita_de": "014042",
+      "ce": "cod poștal",
+      "retrasa_la": "2026-12-28"
+    },
+    {
+      "valoare": "Pădurea Pustnicul",
+      "inlocuita_de": "Pădurea Pustnicu",
+      "ce": "stradă",
+      "retrasa_la": "2026-12-28"
     }
   ]
 }
