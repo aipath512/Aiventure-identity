@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Control al relațiilor AiVenture, v1.0 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
+"""Control al relațiilor AiVenture, v1.1 (2026-12-28). Citește paginile live și semnalează contradicțiile. Nu modifică nimic.
 Utilizare: python3 control/verifica_relatii.py [--json raport.json]   Cod de ieșire 1 dacă există contradicții."""
 import json, re, subprocess, sys, time
 from pathlib import Path
@@ -79,6 +79,13 @@ with ThreadPoolExecutor(6) as ex:
 # 4. legătura dublă /ai/ <-> llms.txt
 a = get('https://aiventure.ro/ai/')[1]
 nota('REL-000012', 'OK' if 'href="/llms.txt"' in a and 'https://aiventure.ro/ai/' in L else 'CONTRADICTIE', '/ai/ ↔ llms.txt')
+import tabel_ai
+bl = tabel_ai.bloc(a)
+nota('TABEL-AI', 'OK' if bl == tabel_ai.tabel() else 'CONTRADICTIE', 'tabelul din /ai/ este identic cu masterul' if bl == tabel_ai.tabel() else 'tabelul din /ai/ diferă de master' if bl else 'marcajele tabelului lipsesc din /ai/')
+cu, su = get('https://ecbtax.com/dovezi/'); co, so = get('https://aiventure.ro/dovezi/')
+nota('REL-000017', 'NEVERIFICABIL' if '200' not in (cu,) or co != '200' else 'OK' if 'aiventure.ro' in su and 'ecbtax.com' in so else 'LIPSA', 'dovezile AiVenture ↔ ECBTAX')
+for p in M['referinte']['comunicate_presa']:
+    cp, sp = get(p['url']); nota('REL-000018', 'NEVERIFICABIL' if cp != '200' else 'OK' if p['url'] in a and 'aiventure.ro/ai' in sp else 'LIPSA', f"/ai/ ↔ {p['editor']}")
 # 5. surse externe: trimitem noi acolo? trimit ele înapoi?
 toate = ' '.join(s for _, s in P.values())
 def ext(e): return e, get(e['url'])

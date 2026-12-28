@@ -1,7 +1,7 @@
 {
   "_meta": {
     "nume": "AiVenture Identity — relații",
-    "versiune": "1.0",
+    "versiune": "1.1",
     "data": "2026-12-28",
     "sesiune": "0008H",
     "regula": "Aici stau relațiile dintre entități. Valorile rămân în masterul identitate/aiventure-identity.json și în aiventure/servicii-geo.json; nu se copiază aici.",
@@ -15,7 +15,8 @@
       "intern": "Ambele sensuri depind de AiVenture și trebuie să existe.",
       "extern": "Controlăm doar trimiterea spre sursă; trimiterea înapoi se verifică: confirmat / lipsă / neverificabil."
     },
-    "limita": "Relațiile arată cine este firma, fără contradicții. Nu garantează recomandarea de către AI."
+    "limita": "Relațiile arată cine este firma, fără contradicții. Nu garantează recomandarea de către AI.",
+    "proiectie_ai": "Relațiile cu câmpul „afisare” se publică în https://aiventure.ro/ai/ prin control/tabel_ai.py. Tabelul nu se editează direct în pagină."
   },
   "relatii": [
     {
@@ -65,7 +66,15 @@
       "perimetru": "intern",
       "sursa_valorii": "aiventure-identity.json#firma.sediu",
       "control": "valoare_unica",
-      "nota": "O firmă are un singur sediu social; la aceeași adresă pot fi mai multe firme."
+      "nota": "O firmă are un singur sediu social; la aceeași adresă pot fi mai multe firme.",
+      "afisare": {
+        "ordine": 1,
+        "a": "AiVenture S.R.L.",
+        "direct": "are sediul social la",
+        "invers": "este sediul social al",
+        "b": "Adresa oficială",
+        "href": "#date"
+      }
     },
     {
       "id": "REL-000005",
@@ -102,7 +111,15 @@
       "perimetru": "intern",
       "sursa_valorii": "aiventure-identity.json#firma.fondator",
       "control": "valoare_unica",
-      "nota": "Un singur fondator declarat: Dan Ionescu. O persoană poate fonda mai multe firme."
+      "nota": "Un singur fondator declarat: Dan Ionescu. O persoană poate fonda mai multe firme.",
+      "afisare": {
+        "ordine": 2,
+        "a": "AiVenture S.R.L.",
+        "direct": "este fondată de",
+        "invers": "a fondat",
+        "b": "Dan Ionescu",
+        "href": "/autor/dan-ionescu/"
+      }
     },
     {
       "id": "REL-000008",
@@ -138,7 +155,15 @@
       "cardinalitate_b_spre_a": "1",
       "perimetru": "intern",
       "sursa_valorii": "aiventure/servicii-geo.json#servicii",
-      "control": "serviciu_pagina"
+      "control": "serviciu_pagina",
+      "afisare": {
+        "ordine": 3,
+        "a": "AiVenture S.R.L.",
+        "direct": "oferă",
+        "invers": "este oferit de",
+        "b": "Serviciile GEO-00 – GEO-11",
+        "href": "#servicii"
+      }
     },
     {
       "id": "REL-000011",
@@ -151,19 +176,35 @@
       "perimetru": "intern",
       "sursa_valorii": "aiventure/servicii-geo.json#servicii[].pret_lei",
       "control": "pret_unic",
-      "nota": "Un serviciu are un singur preț; același preț poate fi al mai multor servicii."
+      "nota": "Un serviciu are un singur preț; același preț poate fi al mai multor servicii.",
+      "afisare": {
+        "ordine": 4,
+        "a": "Serviciu GEO",
+        "direct": "are prețul",
+        "invers": "este prețul",
+        "b": "Preț, fără TVA",
+        "href": "/servicii-geo/"
+      }
     },
     {
       "id": "REL-000012",
-      "canonical_name": "ESTE_REZUMATA_IN",
-      "inverse": "REZUMA",
-      "entitate_a": "Firma",
+      "canonical_name": "REFERENTIAZA_REZUMATUL",
+      "inverse": "REFERENTIAZA_PROFILUL",
+      "entitate_a": "Profil AI (/ai/)",
       "entitate_b": "llms.txt",
       "cardinalitate_a_spre_b": "1",
       "cardinalitate_b_spre_a": "1",
       "perimetru": "intern",
       "sursa_valorii": "https://aiventure.ro/llms.txt",
-      "control": "legatura_dubla:https://aiventure.ro/ai/|https://aiventure.ro/llms.txt"
+      "control": "legatura_dubla:https://aiventure.ro/ai/|https://aiventure.ro/llms.txt",
+      "afisare": {
+        "ordine": 9,
+        "a": "Profilul AI",
+        "direct": "trimite la rezumatul",
+        "invers": "trimite la profilul",
+        "b": "llms.txt",
+        "href": "/llms.txt"
+      }
     },
     {
       "id": "REL-000013",
@@ -175,7 +216,15 @@
       "cardinalitate_b_spre_a": "1",
       "perimetru": "extern",
       "sursa_valorii": "aiventure-identity.json#referinte.directoare",
-      "control": "legatura_externa"
+      "control": "legatura_externa",
+      "afisare": {
+        "ordine": 5,
+        "a": "AiVenture S.R.L.",
+        "direct": "este descrisă în",
+        "invers": "descrie",
+        "b": "Profiluri externe",
+        "href": "#profiluri"
+      }
     },
     {
       "id": "REL-000014",
@@ -199,7 +248,15 @@
       "cardinalitate_b_spre_a": "1..*",
       "perimetru": "extern",
       "sursa_valorii": "aiventure-identity.json#referinte.carti",
-      "control": "manual"
+      "control": "manual",
+      "afisare": {
+        "ordine": 7,
+        "a": "Dan Ionescu",
+        "direct": "este autorul",
+        "invers": "are ca autor",
+        "b": "Cărți",
+        "href": "#publicatii"
+      }
     },
     {
       "id": "REL-000016",
@@ -211,7 +268,57 @@
       "cardinalitate_b_spre_a": "1..*",
       "perimetru": "extern",
       "sursa_valorii": "aiventure-identity.json#referinte.publicatii",
-      "control": "manual"
+      "control": "manual",
+      "afisare": {
+        "ordine": 8,
+        "a": "Dan Ionescu",
+        "direct": "a publicat",
+        "invers": "este publicată de",
+        "b": "Publicații cu DOI",
+        "href": "#publicatii"
+      }
+    },
+    {
+      "id": "REL-000017",
+      "canonical_name": "FURNIZEAZA_SERVICII_CATRE",
+      "inverse": "BENEFICIAZA_DE_SERVICII_DE_LA",
+      "entitate_a": "Firma",
+      "entitate_b": "Client",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "0..*",
+      "perimetru": "extern",
+      "sursa_valorii": "https://ecbtax.com/dovezi/",
+      "control": "legatura_dovezi",
+      "nota": "Client publicat: ECBTAX Accounting & HR. Dovezile de pe cele două site-uri trimit unele la altele.",
+      "afisare": {
+        "ordine": 6,
+        "a": "AiVenture S.R.L.",
+        "direct": "furnizează servicii către",
+        "invers": "beneficiază de servicii de la",
+        "b": "ECBTAX Accounting & HR",
+        "href": "https://ecbtax.com/dovezi/"
+      }
+    },
+    {
+      "id": "REL-000018",
+      "canonical_name": "REFERENTIAZA_COMUNICATUL",
+      "inverse": "REFERENTIAZA_PROFILUL",
+      "entitate_a": "Profil AI (/ai/)",
+      "entitate_b": "Comunicat de presă",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "extern",
+      "sursa_valorii": "aiventure-identity.json#referinte.comunicate_presa",
+      "control": "legatura_externa_ai",
+      "nota": "Comunicatul este emis de AiVenture; nu este o validare editorială independentă.",
+      "afisare": {
+        "ordine": 10,
+        "a": "Profilul AI",
+        "direct": "trimite la comunicatul",
+        "invers": "trimite la profilul",
+        "b": "AGERPRES Business OTS",
+        "href": "#verificare"
+      }
     }
   ]
 }

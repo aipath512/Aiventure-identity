@@ -6,6 +6,7 @@ Masterul unic al identității AiVenture S.R.L. Tot ce privește firma (date leg
 - `identitate/aiventure-identity.json` — masterul. `null` = lipsă (nimic nu se inventează); lista `lipsuri` arată ce rămâne de completat.
 - `identitate/aiventure-relatii.json` — relațiile dintre entități: nume, inversă, cardinalitate în ambele sensuri, perimetru intern/extern, sursa valorii.
 - `control/verifica_relatii.py` — citește paginile live și semnalează contradicțiile; nu modifică nimic.
+- `control/tabel_ai.py` — generează tabelul relațiilor din aiventure.ro/ai/; tabelul nu se editează în pagină.
 - `brand/` — logo (512, 256 în WebP/JPG/PNG), favicon-uri, manifest, `head-snippet.html`; `brand/variante/` = variante neoficiale.
 - `decizii/decizii.json` — registrul deciziilor.
 
