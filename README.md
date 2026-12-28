@@ -8,6 +8,7 @@ Masterul unic al identității AiVenture S.R.L. Tot ce privește firma (date leg
 - `identitate/aiventure-istoric.json` — istoricul valorilor: perioadă de valabilitate, evoluție sau corecție.
 - `control/verifica_relatii.py` — citește paginile live și semnalează contradicțiile; nu modifică nimic.
 - `control/tabel_ai.py` — generează tabelul relațiilor din aiventure.ro/ai/; tabelul nu se editează în pagină.
+- `control/fotografie.py` — fotografia amprentei și delta între două sesiuni H. Fotografiile înghețate: aipath512/firmsfinder, `sesiuni/`; registrul: `sesiuni/registru-sesiuni.json`.
 - `brand/` — logo (512, 256 în WebP/JPG/PNG), favicon-uri, manifest, `head-snippet.html`; `brand/variante/` = variante neoficiale.
 - `decizii/decizii.json` — registrul deciziilor.
 
