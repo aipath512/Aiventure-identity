@@ -1,0 +1,217 @@
+{
+  "_meta": {
+    "nume": "AiVenture Identity — relații",
+    "versiune": "1.0",
+    "data": "2026-12-28",
+    "sesiune": "0008H",
+    "regula": "Aici stau relațiile dintre entități. Valorile rămân în masterul identitate/aiventure-identity.json și în aiventure/servicii-geo.json; nu se copiază aici.",
+    "cardinalitati": [
+      "0..1",
+      "1",
+      "0..*",
+      "1..*"
+    ],
+    "perimetru": {
+      "intern": "Ambele sensuri depind de AiVenture și trebuie să existe.",
+      "extern": "Controlăm doar trimiterea spre sursă; trimiterea înapoi se verifică: confirmat / lipsă / neverificabil."
+    },
+    "limita": "Relațiile arată cine este firma, fără contradicții. Nu garantează recomandarea de către AI."
+  },
+  "relatii": [
+    {
+      "id": "REL-000001",
+      "canonical_name": "ARE_CUI",
+      "inverse": "ESTE_CUI_AL",
+      "entitate_a": "Firma",
+      "entitate_b": "Cod unic de înregistrare",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.cui",
+      "control": "valoare_unica"
+    },
+    {
+      "id": "REL-000002",
+      "canonical_name": "ARE_EUID",
+      "inverse": "ESTE_EUID_AL",
+      "entitate_a": "Firma",
+      "entitate_b": "EUID",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.euid",
+      "control": "valoare_unica"
+    },
+    {
+      "id": "REL-000003",
+      "canonical_name": "ARE_COD_TVA",
+      "inverse": "ESTE_COD_TVA_AL",
+      "entitate_a": "Firma",
+      "entitate_b": "Cod TVA",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.cod_tva",
+      "control": "valoare_unica"
+    },
+    {
+      "id": "REL-000004",
+      "canonical_name": "ARE_SEDIUL_LA",
+      "inverse": "ESTE_SEDIUL_AL",
+      "entitate_a": "Firma",
+      "entitate_b": "Adresă",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "0..*",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.sediu",
+      "control": "valoare_unica",
+      "nota": "O firmă are un singur sediu social; la aceeași adresă pot fi mai multe firme."
+    },
+    {
+      "id": "REL-000005",
+      "canonical_name": "ARE_COD_POSTAL",
+      "inverse": "ESTE_CODUL_POSTAL_AL",
+      "entitate_a": "Adresă",
+      "entitate_b": "Cod poștal",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1..*",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.sediu.cod_postal",
+      "control": "valoare_unica"
+    },
+    {
+      "id": "REL-000006",
+      "canonical_name": "ARE_TELEFON",
+      "inverse": "ESTE_TELEFONUL",
+      "entitate_a": "Firma",
+      "entitate_b": "Telefon",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#contact.telefon",
+      "control": "valoare_unica"
+    },
+    {
+      "id": "REL-000007",
+      "canonical_name": "ESTE_FONDATA_DE",
+      "inverse": "A_FONDAT",
+      "entitate_a": "Firma",
+      "entitate_b": "Persoană",
+      "cardinalitate_a_spre_b": "1..*",
+      "cardinalitate_b_spre_a": "0..*",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.fondator",
+      "control": "valoare_unica",
+      "nota": "Un singur fondator declarat: Dan Ionescu. O persoană poate fonda mai multe firme."
+    },
+    {
+      "id": "REL-000008",
+      "canonical_name": "ESTE_ADMINISTRATA_DE",
+      "inverse": "ADMINISTREAZA",
+      "entitate_a": "Firma",
+      "entitate_b": "Persoană",
+      "cardinalitate_a_spre_b": "1..*",
+      "cardinalitate_b_spre_a": "0..*",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#firma.administrator_legal",
+      "control": "manual"
+    },
+    {
+      "id": "REL-000009",
+      "canonical_name": "PUBLICA",
+      "inverse": "ESTE_PUBLICAT_DE",
+      "entitate_a": "Firma",
+      "entitate_b": "Site",
+      "cardinalitate_a_spre_b": "1..*",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure-identity.json#retea.domenii",
+      "control": "manual"
+    },
+    {
+      "id": "REL-000010",
+      "canonical_name": "OFERA",
+      "inverse": "ESTE_OFERIT_DE",
+      "entitate_a": "Firma",
+      "entitate_b": "Serviciu GEO",
+      "cardinalitate_a_spre_b": "1..*",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure/servicii-geo.json#servicii",
+      "control": "serviciu_pagina"
+    },
+    {
+      "id": "REL-000011",
+      "canonical_name": "ARE_PRETUL",
+      "inverse": "ESTE_PRETUL",
+      "entitate_a": "Serviciu GEO",
+      "entitate_b": "Preț",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "0..*",
+      "perimetru": "intern",
+      "sursa_valorii": "aiventure/servicii-geo.json#servicii[].pret_lei",
+      "control": "pret_unic",
+      "nota": "Un serviciu are un singur preț; același preț poate fi al mai multor servicii."
+    },
+    {
+      "id": "REL-000012",
+      "canonical_name": "ESTE_REZUMATA_IN",
+      "inverse": "REZUMA",
+      "entitate_a": "Firma",
+      "entitate_b": "llms.txt",
+      "cardinalitate_a_spre_b": "1",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "intern",
+      "sursa_valorii": "https://aiventure.ro/llms.txt",
+      "control": "legatura_dubla:https://aiventure.ro/ai/|https://aiventure.ro/llms.txt"
+    },
+    {
+      "id": "REL-000013",
+      "canonical_name": "ESTE_DESCRISA_IN",
+      "inverse": "DESCRIE",
+      "entitate_a": "Firma",
+      "entitate_b": "Profil extern",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "extern",
+      "sursa_valorii": "aiventure-identity.json#referinte.directoare",
+      "control": "legatura_externa"
+    },
+    {
+      "id": "REL-000014",
+      "canonical_name": "A_EMIS",
+      "inverse": "ESTE_EMIS_DE",
+      "entitate_a": "Firma",
+      "entitate_b": "Comunicat de presă",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "1",
+      "perimetru": "extern",
+      "sursa_valorii": "aiventure-identity.json#referinte.comunicate_presa",
+      "control": "legatura_externa"
+    },
+    {
+      "id": "REL-000015",
+      "canonical_name": "A_SCRIS",
+      "inverse": "ESTE_SCRISA_DE",
+      "entitate_a": "Persoană",
+      "entitate_b": "Carte",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "1..*",
+      "perimetru": "extern",
+      "sursa_valorii": "aiventure-identity.json#referinte.carti",
+      "control": "manual"
+    },
+    {
+      "id": "REL-000016",
+      "canonical_name": "A_PUBLICAT",
+      "inverse": "ESTE_PUBLICATA_DE",
+      "entitate_a": "Persoană",
+      "entitate_b": "Publicație cu DOI",
+      "cardinalitate_a_spre_b": "0..*",
+      "cardinalitate_b_spre_a": "1..*",
+      "perimetru": "extern",
+      "sursa_valorii": "aiventure-identity.json#referinte.publicatii",
+      "control": "manual"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+ "data": "2026-12-28T19:26:35Z",
+ "total": {
+  "OK": 32,
+  "CONTRADICTIE": 0,
+  "LIPSA": 6,
+  "NEVERIFICABIL": 14
+ },
+ "rezultate": [
+  {
+   "relatie": "REL-000009",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "https://1clic-ia.eu/ răspunde 000"
+  },
+  {
+   "relatie": "REL-000009",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "https://eu-112.eu/ răspunde 000"
+  },
+  {
+   "relatie": "REL-000001",
+   "stare": "OK",
+   "detaliu": "51415878 pe 20 pagini"
+  },
+  {
+   "relatie": "REL-000002",
+   "stare": "OK",
+   "detaliu": "ROONRC.J2025016406000 pe 20 pagini"
+  },
+  {
+   "relatie": "REL-000003",
+   "stare": "OK",
+   "detaliu": "RO51415878 pe 20 pagini"
+  },
+  {
+   "relatie": "REL-000005",
+   "stare": "OK",
+   "detaliu": "014042 pe 20 pagini"
+  },
+  {
+   "relatie": "REL-000006",
+   "stare": "OK",
+   "detaliu": "40737123540 pe 16 pagini"
+  },
+  {
+   "relatie": "REL-000007",
+   "stare": "OK",
+   "detaliu": "Dan Ionescu / Dan Ionesco pe 20 pagini"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-00: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-01: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-01 = 290 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-02: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-02 = 390 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-07: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-07 = 390 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-09: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-09 = 390 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-03: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-03 = 499 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-04: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-04 = 149 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-05: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-05 = 199 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-06: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-06 = 390 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-08: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-08 = 299 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-10: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-10 = 349 lei"
+  },
+  {
+   "relatie": "REL-000010",
+   "stare": "OK",
+   "detaliu": "GEO-11: pagină live, legătură înapoi la catalog"
+  },
+  {
+   "relatie": "REL-000011",
+   "stare": "OK",
+   "detaliu": "GEO-11 = 390 lei"
+  },
+  {
+   "relatie": "REL-000012",
+   "stare": "OK",
+   "detaliu": "/ai/ ↔ llms.txt"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "Sortlist: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "TechBehemoths: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "GoodFirms: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "Clutch: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "DesignRush: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "Crunchbase: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "Termene.ro: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "ListaFirme.ro: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "FirmeAlert.ro: noi→ea da, ea→noi negăsit"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "OK",
+   "detaliu": "Agenstry: noi→ea da, ea→noi confirmat"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "G2: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "Trustpilot: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "The Manifest: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "NEVERIFICABIL",
+   "detaliu": "RadarFirme.ro: noi→ea da, ea→noi neverificabil (HTTP 403)"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "RisCo.ro: fără adresă în master"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "Pagini Aurii: fără adresă în master"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "Capterra: fără adresă în master"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "Lantern: fără adresă în master"
+  },
+  {
+   "relatie": "REL-000013",
+   "stare": "LIPSA",
+   "detaliu": "Agentery: fără adresă în master"
+  },
+  {
+   "relatie": "REL-000014",
+   "stare": "OK",
+   "detaliu": "AGERPRES: noi→ea da, ea→noi confirmat"
+  }
+ ]
+}
